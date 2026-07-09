@@ -1,5 +1,7 @@
 # Related fields, and 3 strategy questions per field
 
+> Working answers to every question below now live in [`04-question-foundations/`](04-question-foundations/) — start there; this doc remains the question index.
+
 Both source posts sit at the intersection of several professional and academic fields. For each field, three questions relevant to our AI education startup, generated with a hybrid of three thinking lenses applied in a fixed order:
 
 1. **First principles** — what raw asset do these posts actually give us, stripped of hype? *(the opportunity)*
