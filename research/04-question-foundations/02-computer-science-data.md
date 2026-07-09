@@ -6,7 +6,7 @@
 
 Demonstrated on the actual dataset (2026-07-09):
 
-- **Frontier-of-mastery:** simulate a learner who has mastered the 104 topics with `ageRangeEnd ≤ 6` → **166 topics** sit on the hard-prerequisite frontier ("Monitoring Comprehension", "Prepositions", "Joining Words with 'And'"…). One set-intersection per learner; trivially fast at this scale (1,590 nodes / 3,221 edges fits in memory whole).
+- **Frontier-of-mastery:** simulate a learner who has mastered the 104 topics with `ageRangeEnd ≤ 6` → **166 topics** sit on the hard-prerequisite frontier ("Monitoring Comprehension", "Prepositions", "Joining Words with 'And'"…), 246 counting never-gated root topics. One set-intersection per learner; trivially fast at this scale (1,590 nodes / 3,221 edges fits in memory whole). Runnable: [`prototypes/frontier_demo.py`](../../prototypes/frontier_demo.py).
 - **Remediation paths:** reverse topological walk works — "Decimals and fractions (age 11+)" resolves to **79 transitive prerequisites**, orderable by depth. The longest chain in the graph is 28 levels, so paths stay human-comprehensible.
 - **Priority ordering:** `centrality` behaves as a foundational-ness score — the top of the list is one-to-one counting (1.0), "How Many in Total?" (0.97), pencil grip (0.665). Weight remediation by it so we fix load-bearing gaps first. (Caveat: History outlier, see doc 01, Q1.3.)
 

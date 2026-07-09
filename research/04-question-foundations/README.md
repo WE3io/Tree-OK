@@ -21,6 +21,6 @@ Computed 2026-07-09 against os-taxonomy v1 (`generatedAt: 2026-07-08`):
 - **Standards coverage is uneven:** English 86%, PSD 57%, Math 54%, Science 46%, **History / Life Skills / Computing / Learning to Learn 0%**. 772 topics (49%) have no standards link.
 - **Centrality top-15 is dominated by early-years Math/English** (one-to-one counting = 1.0, pencil grip = 0.665). One outlier: "Modern Archaeology and Egyptian Ethics" (History, ages 10–12) at 0.473.
 - Graph shape: 100 root topics, 327 leaves, longest prerequisite chain **28 levels** (ending at "Relative Motion"). Only **5% of edges cross subjects**.
-- Demo: "Decimals and fractions (age 11+)" has **79 transitive prerequisites**. Mastering the 104 topics with ageRangeEnd ≤ 6 puts **166 topics** on the hard-prerequisite frontier.
+- Demo: "Decimals and fractions (age 11+)" has **79 transitive prerequisites**. Mastering the 104 topics with ageRangeEnd ≤ 6 puts **166 topics** on the hard-prerequisite frontier (246 counting never-gated root topics — run `prototypes/frontier_demo.py --mastered-through-age 6`).
 - Clusters cover only **5 of 8 subjects** (none for Computing, Life Skills, Learning to Learn); age bands 5–10.
 - Computing (21 topics) is **all conceptual AI literacy** — no programming, algorithms, or data representation. Learning to Learn (18) is a clean metacognition progression.
