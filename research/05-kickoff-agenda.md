@@ -23,4 +23,4 @@ Mastery thresholds, tutor interaction modes, session guardrails, open-source str
 
 ## After the meeting
 
-Update the three issues with outcomes, flip ADR statuses, and unblocked workstreams start. The PR stays open as the discussion record for the research docs themselves.
+Update the three issues with outcomes, flip ADR statuses, and unblocked workstreams start. Discussion on the research docs themselves happens in the [issues](https://github.com/WE3io/Tree-OK/issues) (#1–#16 map to the docs' "team decisions" sections); doc changes go through PRs against `main` from here on.
